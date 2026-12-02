@@ -2,6 +2,8 @@
 
 Seeded practice tasks for online assessments: numerical reasoning, inductive reasoning (odd one out and rule grids) and grid memory. It runs entirely in the browser and is built with React, TypeScript and Vite.
 
+Try it yourself: [https://juliusmiller.github.io/practice-lab/](https://juliusmiller.github.io/practice-lab/)
+
 ![The numerical module: data sheets on the left, statement and feedback on the right](docs/screenshots/numerical.png)
 
 ## What's inside
